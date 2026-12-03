@@ -65,3 +65,10 @@ Async<int> inner_function(int i) {
 - https://www.youtube.com/watch?v=lKUVuaUbRDk
 - https://godbolt.org/z/d7EPTGTdd
 - https://releases.llvm.org/21.1.0/tools/clang/docs/DebuggingCoroutines.html
+
+![std coroutine](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/melintea/coroutine-tools/refs/heads/main/doc/std_coroutine.puml)
+![std coroutine](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/melintea/coroutine-tools/refs/heads/main/doc/std_coroutine_sequence.puml)
+
+![std coroutine](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/melintea/coroutine-tools/refs/heads/main/doc/corodebug_class.puml)
+![std coroutine](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/melintea/coroutine-tools/refs/heads/main/doc/corodebug_sequence.puml)
+
